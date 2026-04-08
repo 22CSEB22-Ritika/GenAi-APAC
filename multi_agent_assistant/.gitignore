@@ -70,3 +70,6 @@ Thumbs.db
 # MyPy
 .mypy_cache/
 
+multi_agent_assistant/multi-agent-key.json
+multi-agent-key.json
+*-key.jsongit push --force-with-lease -u origin main
